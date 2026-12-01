@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from typing import Optional
 from drafter import *
 
+set_website_style("sakura")
 set_website_title("Videogame Library")
 set_site_information(
     author="Matthew Melville",
