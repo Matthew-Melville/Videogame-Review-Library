@@ -9,7 +9,7 @@ set_site_information(
     author="Matthew Melville",
     description="A Videogame Review Library",
     sources="Thanks to the Drafter docs and my study group.",
-    planning=["plan.pdf", "design.pdf"],
+    planning=["plan.pdf", "design.pdf", "feedback.pdf"],
     links=["https://github.com/Matthew-Melville/Videogame-Review-Library"]
 )
 hide_debug_information()
